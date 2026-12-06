@@ -26,14 +26,16 @@ book:
     - href: 02_expectations.qmd
       text: "Expectations"
     - 03_logistics.qmd
-    - href: 04_support.qmd
+    - href: 04_finance.qmd
+      text: "Finances"
+    - href: 05_support.qmd
       text: "Getting Support"
-    - 05_policies.qmd
-    - href: 06_practices.qmd
+    - 06_policies.qmd
+    - href: 07_practices.qmd
       text: "Best Practices"
-    - href: 07_dissemination.qmd
+    - href: 08_dissemination.qmd
       text: "Dissemination"
-    - 08_offboarding.qmd
+    - 09_offboarding.qmd
     #- references.qmd
 
 bibliography: references.bib
