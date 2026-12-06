@@ -4,14 +4,70 @@
 
 
 ## Supervision meetings and annual reviews
+### Students
+It is your responsibility to arrange for regular supervision meetings with Arish and the rest of your supervisory team. PhD students should aim to have:
 
+* a meeting with the entire supervisory team once a month, where you can discuss the overall trajectory of your projects, report on progress on your thesis goals, and get support on big-picture issues; and
+* a 1:1 meeting with Arish once every 2 weeks, where you can discuss more granular issues or get support with aspects of your degree beyond the science.
 
-## Conferences and professional networks
+PhD students will also need to follow [INCR processes](https://uoe.sharepoint.com/sites/INCR-Postgraduate-research-students/SitePages/Guidance-for-our-Postgraduate-Research-Students.aspx) for annual reviews. These take place 8 weeks, 1 year, and 2 years into the PhD, followed by a final-year review if necessary, and should typically involve the entire supervisory team and an independent thesis chair.
+
+### Staff
+It is your responsibility to arrange for regular check-in meetings with Arish. For most lab members, check-in meetings should take place at least once every 2 weeks. This is your opportunity to discuss your progress 1:1 with Arish, bring up any concerns or issues informally, and seek advice. These meetings are also a chance to regularly consider your longer-term career goals and how the NeuroHIV Lab can support you in achieving those goals.
+
+Staff members will also need to schedule an annual review every summer (typically June or July). Details of this are circulated by HR teams each year.
+
+## Professional networks
+
+Below is a list of professional networks that you may consider joining, if they are relevant to your project or career goals. Unfortunately, member fees for scholarly societies cannot be covered by our lab funding, but most of the organisations listed below are fairly inexpensive to join, especially for early-career researchers.
+
+* [British Neuroscience Association](https://www.bna.org.uk/) - Arish is a member, and membership also provides automatic access to the [Federation of European Neuroscience Societies](https://www.fens.org/)
+* [Southern African Neuroscience Society](https://saneurosoc.co.za/) - Arish is a member
+* [Society for Neuroscientists of Africa](https://sonafrica.net/) - Arish is a member
+* [ALBA Network](https://www.alba.network/) - membership is opt-in and free
+* [British HIV Association](https://bhiva.org/) - primarily (but not only) for clinicians
+* [European AIDS Clinical Society](https://www.eacsociety.org/) - has an excellent annual 'Young Investigators' programme
+* [European College of Neuropharmacology](https://www.ecnp.eu/)
+
+## Conferences
+
+Below is a list of conferences that we regularly attend.
+
+#### Europe
+* [UK HIV & CNS Day](https://hivcns.co.uk/) - annual, in London
+* [UKRI Mental Health Platform](https://www.mentalhealthplatform.ac.uk/) Research Summit - annual
+* BNA [Festival of Neuroscience](https://www.bna.org.uk/events/festival-of-neuroscience.html) - biennial
+* FENS [Forum](https://www.fens.org/meetings/fens-forum) - biennial, alternating with BNA Festival
+
+#### Africa
+* [SANS Symposium](https://saneurosoc.co.za/sans-symposia/) - annual
+* [SONA](https://sonafrica.net/events) - biennial, aligned with BNA Festival years
+* [INTEREST](http://interestworkshop.org/) - annual
+
+#### Elsewhere
+* [AIDS](https://www.iasociety.org/global-rotation-for-conferences) - biennial
 
 
 ## Getting involved with activities outside your project
 
+You may want to get involved with activities outside your research project which support your overall career development. This can fall broadly into two categories:
+
+1.  Academic citizenship, including serving on University or external committees, reviewing papers for journals, or teaching at the University. These activities are **unremunerated** and you are volunteering your time for them, because academia relies on all members of the community providing a bit of unpaid labour to keep the system running (or, indeed, to try to improve the system for others). You do not need to seek Arish's approval for these activities, as long as they take up no more than 10% (i.e. half a day per week) of your time and do not impede you from accomplishing your project goals.
+
+2.  Work experience, including internships, part-time roles, or consultancy. These activities are **remunerated** (except in the case of unpaid internships) and typically require a substantial time commitment. You need to seek Arish's approval before applying for any such activities, so that you can mutually agree that the activity aligns with your overall career plans and will not impede you from accomplishing your project goals.
+
+In all cases, Arish will support any activities you seek to undertake outside your project with the assumption that **your primary project is always your first priority**.
+
+Nothing described here applies to activities that you undertake outside your normal working hours. That is: if you're doing it outside your working hours, you don't have to seek approval from Arish (again, as long as it doesn't impact your research project). Having hobbies or interests outside academia that you can turn to at the end of each workday is, in fact, the secret to thriving in a mentally-demanding industry!
 
 ## Letters of recommendation
 
+Lab members will require letters of recommendation to support applications for further training, funding, or jobs. To be clear: **letters of recommendation are unavoidable in academia, and you should never feel hesitant to ask for one**. Don't worry if you (1) have already asked for X numbers of letters in the last few months, or (2) have not been in the lab for X number of years. It is expected that you will ask for letters of recommendation, and Arish will always agree to write one for you.
 
+When requesting a letter of recommendation, it is helpful if you provide:
+
+- [ ] At least 1 month's time from when you send the request to when the letter is due to be submitted;
+- [ ] A link to the opportunity you're applying to and a clear summary of the instructions for submitting the letter; and
+- [ ] A draft of the main text of the letter.
+
+The last requirement there is not a consequence of laziness or disregard on Arish's part. Contrary to popular belief, providing a few draft paragraphs of your letter of recommendation to the referee actually makes for a stronger letter, because *you* will know best which parts of your research skills and experiences you want to highlight to the evaluation committee. For example, you may have already spoken at length about your ability to write and publish papers in your parts of the application and provided evidence to support this. In this case, it would not be super helpful if your letter writer also spent a big chunk of the letter (which is usually capped for space anyway) on this aspect. You may want them to talk about a different, complementary skill - for example, your laboratory skills - to which only they can reliably attest. Providing a draft letter of recommendation to your referee can therefore be an important strategic step to making sure all your application elements fit together well, without redundancy, and with strong evidence. 
