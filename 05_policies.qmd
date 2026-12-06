@@ -1,14 +1,14 @@
 # Policies
 
-### Use of generative AI or large-language models
+## Use of generative AI or large-language models
 
 
 
-### Scientific integrity
+## Scientific integrity
 
 
 
-### Authorship
+## Authorship
 We follow the IJCME recommendations on [Defining the Role of Authors and Contributors](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html), which state that authorship should be based on four criteria:
 
 1.  Substantial contributions to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work;
@@ -22,9 +22,9 @@ In the biomedical sciences, first authorship typically lies with the lead analys
 
 
 
-### Harassment, discrimination, or bullying
+## Harassment, discrimination, or bullying
 
 
 
-### Leave and sickness
+## Leave and sickness
 
