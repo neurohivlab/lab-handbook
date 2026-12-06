@@ -2,19 +2,40 @@
 
 ## Internal communication
 
+* **Email etiquette**: Emails should be respectful and professional in tone and style. This is not an 'instant' mode of communication, so you should typically not expect an immediate response, especially if emailing outside normal working hours.
+* **Preparing for meetings**: For supervision meetings, always send a written agenda a few days in advance, so that everyone attending can prepare for the meeting appropriately. After the meeting, you can send a written update to summarise what was discussed, but this is not essential.
+* **Sending documents for review**: When sending a document for review, include a deadline (allowing for at least 2 weeks). This helps others plan their workload and reduces your stress in waiting for feedback to come in. Name files with the version number upfront (e.g. `v1.0 OFH Manuscript Draft.docx`) to easily keep track of versions. Anytime you start making edits to a file, it should get a new version number. Remember to archive all previous versions - you can never foresee when you might want to recover a section you wrote for a previous version.
+* **Preferred modes of communication**: We communicate primarily via email. Teams messages can be used for urgent issues on remote-working days. We should not use more informal means (e.g. WhatsApp, iMessage, SMS) for work-related communication.
 
 ## External communication and public profiles
 
-
-## Ethics and confidentiality
+* **Email etiquette**: Emails should be respectful and professional in tone and style. You should feel free to cc Arish in any conversations with external parties that you feel are useful for him to be aware of; don't worry about crowding his inbox.
+* **Clarity and accuracy**: Ensure all communications are aligned with our obligations to the University, funders, and wider patient communities. Before sending an email, ask: "Could this email be misconstrued by people who are not experts in this area?" Clearly list your role in your email signature and never speak on behalf of the lab or the university.
+* **Branding**: Make sure to use the right templates for presentations to incorporate the NeuroHIV Lab, INCR, and University of Edinburgh branding.
+* **Maintaining a public profile**: Platforms such as LinkedIn and BlueSky can be really helpful for networking. However, they are also *public*, so you should be aware that anything you post on these platforms is available for the world to view. Posts relating to research in the lab should ensure they are professional in tone and accurate in content.
 
 
 ## Research data management
 
+* **Storage and sharing**: Use University of Edinburgh [DataStore](https://digitalresearchservices.ed.ac.uk/resources/datastore) to store data and [DataSync](https://datasync.ed.ac.uk/index.php/login) to share raw data privately. Do not share raw data with anyone without prior approval from Arish.
+* **Folder organisation**: Good folder organisation can be a lifesaver. You might think that you'll remember where to find that one draft figure a year from now... but you won't. Organise your folders well by function and year, and name files clearly with version numbers. This is especially essential for your folder and subfolders in our lab [SharePoint](https://uoe.sharepoint.com/sites/NeuroHIVLab/), which we all need to commit to keeping organised.
+
 
 ## Open science
 
+Our lab policy is to share data openly when it is possible and safe to do so. This means that we will **share data publicly** at the point of publication of a paper, normally using the [Edinburgh DataShare](https://datashare.ed.ac.uk/) service, *except* in cases where:
+
+* Data is owned by collaborators, and they do not wish to share it publicly; or
+* Data is deemed to sensitive or with high potential for re-identification, in which case it may be shared with restricted access using the [Edinburgh DataVault](https://digitalresearchservices.ed.ac.uk/resources/data-vault) service.
+
+Our lab policy is also to **share code openly** when it is possible to do so using GitHub. You must ensure that code is reproducible, includes an appropriate README file and metadata to explain all the code, and that it *does not include any raw data*. You should use [Zenodo](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content) to create a citable DOI for your GitHub repository, and include this DOI in publications associated with that code.
 
 ## Lived experience involvement
 
+Our work often involves people with lived experience of HIV and/or mental health conditions. Their perspectives are invaluable to shaping our research design and ensuring that our research is truly meaningful to the communities we hope to serve. Confidentiality is of the highest importance when involving people with lived experience in our research, due to the sensitive nature of these diagnoses.
 
+You should ensure that lived experience advisors:
+
+* are not named in any public documents, unless they provide explicit written consent to be named;
+* are not cc'd in emails together, unless they have already met each other in a panel meeting, since this risks revealing people's diagnostic status (use bcc instead); and
+* receive clear and concise requests for input, with timelines and compensation rates outlined from the beginning.
