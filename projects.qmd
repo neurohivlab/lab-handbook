@@ -1,2 +1,26 @@
-# Quick-Start Checklists for Specific Projects
+# Quick-Start Checklists by Project Type
+
+## Data Analysis Projects
+
+### General requirements
+
+
+### Our Future Health (UK)
+
+
+### All of Us (USA)
+
+
+
+
+
+## Data Collection Projects
+
+
+
+## Evidence Synthesis Projects
+
+
+
+## Lab-Based Projects
 
