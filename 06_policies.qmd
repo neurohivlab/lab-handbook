@@ -20,7 +20,7 @@ The process for staff can be a little more confusing, so following is a checklis
 
 - [ ] When you fall sick and are unable to work, notify Arish (or your line manager, if different) via Teams, email, or phone. Include a reason for your absence and how long you expect to be away (if known).
 - [ ] Arish (or your line manager) will then file a sick leave period for you in People & Money.
-- [ ] If are absent for 3 days or less, no notes are required. If you are absent for 4-7 days, you will be asked to complete a self-certification about your absence. If you are absent for 8 days or more, you will need to send a fit note or hospital documentation to Arish.
+- [ ] If you are absent for 3 days or less, no notes are required. If you are absent for 4-7 days, you will be asked to complete a self-certification about your absence. If you are absent for 8 days or more, you will need to send a fit note or hospital documentation to Arish.
 - [ ] When you return to work, Arish will complete a Return to Work form and submit it via People & Money, along with your self-certification or fit note if relevant.
 
 ## Use of generative AI or large-language models
