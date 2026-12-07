@@ -338,5 +338,55 @@
     "crumbs": [
       "<span class='chapter-number'>9</span>  <span class='chapter-title'>Leaving the Lab</span>"
     ]
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "10  Quick-Start Checklists by Project Type",
+    "section": "",
+    "text": "Data Analysis Projects",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Project-Specific Info</span>"
+    ]
+  },
+  {
+    "objectID": "projects.html#data-analysis-projects",
+    "href": "projects.html#data-analysis-projects",
+    "title": "10  Quick-Start Checklists by Project Type",
+    "section": "",
+    "text": "General requirements\n\n\nOur Future Health (UK)\n\n\nAll of Us (USA)",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Project-Specific Info</span>"
+    ]
+  },
+  {
+    "objectID": "projects.html#data-collection-projects",
+    "href": "projects.html#data-collection-projects",
+    "title": "10  Quick-Start Checklists by Project Type",
+    "section": "Data Collection Projects",
+    "text": "Data Collection Projects",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Project-Specific Info</span>"
+    ]
+  },
+  {
+    "objectID": "projects.html#evidence-synthesis-projects",
+    "href": "projects.html#evidence-synthesis-projects",
+    "title": "10  Quick-Start Checklists by Project Type",
+    "section": "Evidence Synthesis Projects",
+    "text": "Evidence Synthesis Projects",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Project-Specific Info</span>"
+    ]
+  },
+  {
+    "objectID": "projects.html#lab-based-projects",
+    "href": "projects.html#lab-based-projects",
+    "title": "10  Quick-Start Checklists by Project Type",
+    "section": "Lab-Based Projects",
+    "text": "Lab-Based Projects",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Project-Specific Info</span>"
+    ]
   }
 ]
