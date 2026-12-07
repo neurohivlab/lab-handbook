@@ -6,6 +6,8 @@
 
 For all projects involving analysis of existing data, we need to ensure sponsorship and ethical review has been granted before accessing the data. If data is being provided by collaborators outside the UK, ethical approval from a Research Ethics Committee (REC) in their country will also be needed. In all cases, you should keep careful records of all draft documents and approval letters in our [SharePoint](https://uoe.sharepoint.com/sites/NeuroHIVLab) site.
 
+If data is being shared with us by external collaborators, we should follow their guidance on approvals needed and processes for data access. However, data should *never* be sent or received via email; if collaborators do not have an established process for data sharing, please use [Edinburgh DataSync](https://datasync.ed.ac.uk/) to receive data, where external users can easily create accounts and deposit data securely.
+
 #### Analysis of UK data only
 
 - [ ] Complete a [Data-Only Study Protocol](https://accord.scot/sites/default/files/2026-04/CR007-T19%20Data%20Only%20Protocol%20Template%20v3.0.docx) and [EMREC Level 0 form](https://uoe.sharepoint.com/sites/EMREC/Shared%20Documents/EMREC%20Level%200%20form%20-%20version%20v1.1%20Jul%202026/EMREC%20Level%200%20Ethics%20Form.docx)
@@ -53,11 +55,10 @@ All University of Edinburgh researchers have free access to both Registered and 
 
 ## Data Collection Projects
 
-
-
-## Evidence Synthesis Projects
+This section will be updated as new projects commence.
 
 
 
 ## Lab-Based Projects
 
+This section will be updated as new projects commence.
