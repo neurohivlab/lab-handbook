@@ -22,21 +22,21 @@ book:
   date: today #updates date published based on last time it was edited
   chapters:
     - index.qmd #the landing page file *must* be called 'index.qmd'
-    - _pages/onboarding.qmd
-    - href: _pages/expectations.qmd
+    - onboarding.qmd
+    - href: expectations.qmd
       text: "Expectations"
-    - _pages/logistics.qmd
-    - href: _pages/finance.qmd
+    - logistics.qmd
+    - href: finance.qmd
       text: "Finances"
-    - href: _pages/support.qmd
+    - href: support.qmd
       text: "Getting Support"
-    - _pages/policies.qmd
-    - href: _pages/practices.qmd
+    - policies.qmd
+    - href: practices.qmd
       text: "Best Practices"
-    - href: _pages/dissemination.qmd
+    - href: dissemination.qmd
       text: "Dissemination"
-    - _pages/offboarding.qmd
-    - href: _pages/projects.qmd
+    - offboarding.qmd
+    - href: projects.qmd
       text: "Project-Specific Info"
     #- references.qmd
 
