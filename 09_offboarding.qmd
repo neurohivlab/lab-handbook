@@ -13,5 +13,5 @@ Any research data or intellectual property generated using NeuroHIV Lab funding 
 - [ ] Archive all your code in private repositories in the [Lab GitHub](https://github.com/neurohivlab/), including a README file explaining the code and data
 - [ ] Archive all your research data in Edinburgh DataStore
 - [ ] Archive all your papers, posters, and presentations (even if in draft form) in the [Lab SharePoint](https://uoe.sharepoint.com/sites/NeuroHIVLab/SitePages)
-- [ ] If you are leaving an ongoing project, write a short handover document explaining the goals, progress, data structure, and f9lder organisation (with links when relevant) for others to continue the research
+- [ ] If you are leaving an ongoing project, write a short handover document explaining the goals, progress, data structure, important contacts, and folder organisation (with links when relevant) for others to continue the research
 - [ ] Leave non-UoE contact details with Arish so we can stay in touch!

@@ -1,6 +1,6 @@
 # Roles and Expectations
 
-Below is a list of commitments that we make to one another to foster a positive, productive, and inclusive research culture. These commitments rest alongside our obligations to comply with broader [policies](05_policies.qmd) and [best practices](06_practices.qmd), which all of us should also regularly review.
+Below is a list of commitments that we make to one another to foster a positive, productive, and inclusive research culture. These commitments rest alongside our obligations to comply with broader [policies](06_policies.qmd) and [best practices](07_practices.qmd), which all of us should also regularly review.
 
 ### What the PI expects from you
 
