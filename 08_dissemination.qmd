@@ -12,7 +12,7 @@ It is considered best practice to get approval from all co-authors listed on an 
 ### Checklist for preparing posters
 - [ ] Start with the correct template for posters (portrait or landscape) from our [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/) under 'Templates'
 - [ ] Ensure you use the NeuroHIV Lab logo and the Edinburgh INCR logo on all posters at minimum; other logos, including funders and collaborating institutions, should also be included whenever relevant
-- [ ] Minimise the number of words (a good rule of thumb is a maximum of 500 words total) and use high-resolution images; include your own email and the [lab website](https://neurohivlab.com) on the poster
+- [ ] Minimise the number of words (a good rule of thumb is a 500 words or fewer) and use high-resolution images; include your own email and the [lab website](https://neurohivlab.com) on the poster
 - [ ] Once you have a draft ready, upload it into your subfolder in the [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/)
 - [ ] Send the poster to Arish for first round of feedback, allowing at least 1 week to receive feedback
 - [ ] If required (check with Arish), send the revised poster to other co-authors for approval, allowing at least 1 week to receive feedback
@@ -34,7 +34,7 @@ It is considered best practice to get approval from all co-authors listed on an 
 Writing up a study for publication is an exciting and rewarding process. It gives you time to truly think about your data, your analytical approach, and the implications of your findings in great detail. It is also a 'marathon, not a sprint' - writing, submitting, revising, and finally publishing is a long process. It is important to follow best practice to ensure that the paper you publish in the end is the best possible version of itself.
 
 :::callout-important
-Writing and revising a paper is an important part of the scientific process, and your individual voice helps to make an article all the more engaging for human readers. Use of generative AI in this process risks the authenticity of your paper. While you can (responsibly) use generative AI for some other research tasks in the lab (see our [policies](06_policies.qmd) for more details), **we do not allow the use of generative AI or LLMs to write or revise papers** coming from the NeuroHIV Lab. 
+Writing and revising a paper is a critical part of the scientific process, and your individual voice helps to make an article all the more engaging for human readers. Use of generative AI in this process risks the authenticity of your paper. While you can (responsibly) use generative AI for some other research tasks in the lab (see our [policies](06_policies.qmd) for more details), **we do not allow the use of generative AI or LLMs to write or revise papers** coming from the NeuroHIV Lab. 
 :::
 
 All co-authors also need to provide explicit approval for a first submission of a journal article. Depending on the collaborators involved, there may also be external approval processes required. The checklist below will help you navigate this process and ensure all relevant approvals have been obtained.
