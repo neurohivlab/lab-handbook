@@ -27,7 +27,7 @@
 Our lab policy is to share data openly when it is possible and safe to do so. This means that we will **share data publicly** at the point of publication of a paper, normally using the [Edinburgh DataShare](https://datashare.ed.ac.uk/) service, *except* in cases where:
 
 * Data is owned by collaborators, and they do not wish to share it publicly; or
-* Data is deemed to sensitive or with high potential for re-identification, in which case it may be shared with restricted access using the [Edinburgh DataVault](https://digitalresearchservices.ed.ac.uk/resources/data-vault) service.
+* Data is deemed too sensitive or with high potential for re-identification, in which case it may be shared with restricted access using the [Edinburgh DataVault](https://digitalresearchservices.ed.ac.uk/resources/data-vault) service.
 
 Our lab policy is also to **share code openly** when it is possible to do so using GitHub. You must ensure that code is reproducible, includes an appropriate README file and metadata to explain all the code, and that it *does not include any raw data*. You should use [Zenodo](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content) to create a citable DOI for your GitHub repository, and include this DOI in publications associated with that code.
 
