@@ -4,14 +4,14 @@
 This page will be developed further in time.
 :::
 
-If you are leaving the lab, either because you have completed their degree/project or because you are moving on to a new opportunity, we want to make sure that your work is appropriately and safely archived to avoid any loss of time, effort, or data.
+If you are leaving the lab, either because you have completed your degree/project or because you are moving on to a new opportunity, we want to make sure that your work is appropriately and safely archived to avoid any loss of time, effort, or data.
 
 Any research data or intellectual property generated using NeuroHIV Lab funding will remain in the ownership of the lab PI. Any data or outputs that you produced with your own funding, or which was previously agreed to be in your ownership, will remain yours.
 
 ### Checklist
 
 - [ ] Archive all your code in private repositories in the [Lab GitHub](https://github.com/neurohivlab/), including a README file explaining the code and data
-- [ ] Archive all of your research data in Edinburgh DataStore
+- [ ] Archive all your research data in Edinburgh DataStore
 - [ ] Archive all your papers, posters, and presentations (even if in draft form) in the [Lab SharePoint](https://uoe.sharepoint.com/sites/NeuroHIVLab/SitePages)
-- [ ] If you are leaving an ongoing project, write a short handover document explaining the goals, progress, data structure, and storage for others to continue the research
+- [ ] If you are leaving an ongoing project, write a short handover document explaining the goals, progress, data structure, and f9lder organisation (with links when relevant) for others to continue the research
 - [ ] Leave non-UoE contact details with Arish so we can stay in touch!
