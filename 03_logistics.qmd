@@ -42,7 +42,7 @@ Instructions on connecting to DataStore are available for [Windows](https://www.
 
 Research data can be shared confidentially using [DataSync](https://datasync.ed.ac.uk/index.php/apps/files/?dir=/&fileid=1111411969) (which also connects directly with DataStore), and shared publicly at the point of publication using [DataShare](https://datashare.ed.ac.uk/).
 
-Documents (not including research data) should be stored and organised appropriately in our SharePoint site within your own folder.
+Documents (not including research data) should be stored and organised appropriately in our [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/) within your own folder.
 
 #### Printing and mailing
 

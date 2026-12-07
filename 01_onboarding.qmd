@@ -19,7 +19,7 @@
 #### First day
 - [ ] Meet with Arish
 - [ ] Complete Usher Building Health & Safety training, building access request form, and induction form
-- [ ] Get access to the NeuroHIV Lab [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/SitePages) and [GitHub](https://github.com/neurohivlab/)
+- [ ] Get access to the NeuroHIV Lab [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/) and [GitHub](https://github.com/neurohivlab/)
 - [ ] Get familiar with the office space
 - [ ] Pick up your University-managed laptop
 
@@ -51,7 +51,7 @@ This checklist will be most relevant to those who are registered at other instit
 #### First day
 - [ ] Meet with Arish
 - [ ] Complete Usher Building Health & Safety training, building access request form, and induction form
-- [ ] Get access to the NeuroHIV Lab [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/SitePages) and [GitHub](https://github.com/neurohivlab/)
+- [ ] Get access to the NeuroHIV Lab [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/) and [GitHub](https://github.com/neurohivlab/)
 - [ ] Get familiar with the office space
 - [ ] Pick up your University-managed laptop
 
