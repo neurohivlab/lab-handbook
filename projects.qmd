@@ -4,11 +4,48 @@
 
 ### General requirements
 
+For all projects involving analysis of existing data, we need to ensure sponsorship and ethical review has been granted before accessing the data. If data is being provided by collaborators outside the UK, ethical approval from a Research Ethics Committee (REC) in their country will also be needed. In all cases, you should keep careful records of all draft documents and approval letters in our [SharePoint](https://uoe.sharepoint.com/sites/NeuroHIVLab) site.
+
+#### Analysis of UK data only
+
+- [ ] Complete a [Data-Only Study Protocol](https://accord.scot/sites/default/files/2026-04/CR007-T19%20Data%20Only%20Protocol%20Template%20v3.0.docx) and [EMREC Level 0 form](https://uoe.sharepoint.com/sites/EMREC/Shared%20Documents/EMREC%20Level%200%20form%20-%20version%20v1.1%20Jul%202026/EMREC%20Level%200%20Ethics%20Form.docx)
+- [ ] Submit both documents to ACCORD for review, and revise as needed
+- [ ] Once ACCORD approval has been granted, submit all documents to EMREC for review, and revise as needed
+- [ ] Once EMREC approval has been granted, archive approval letters and begin analysis.
+
+#### Analysis of data collected outside the UK
+
+- [ ] Complete a [Data-Only Study Protocol](https://accord.scot/sites/default/files/2026-04/CR007-T19%20Data%20Only%20Protocol%20Template%20v3.0.docx) and [EMREC Level 0 form](https://uoe.sharepoint.com/sites/EMREC/Shared%20Documents/EMREC%20Level%200%20form%20-%20version%20v1.1%20Jul%202026/EMREC%20Level%200%20Ethics%20Form.docx)
+- [ ] Submit both documents to ACCORD for review, and revise as needed
+- [ ] Once ACCORD approval has been granted, submit all documents to EMREC for review, and revise as needed
+- [ ] Once EMREC approval has been granted, submit all documents to an in-country REC, and revise as needed
+- [ ] Once in-country REC approval has been granted, archive approval letters and begin analysis.
+
 
 ### Our Future Health (UK)
+We have an active study with [Our Future Health](https://research.ourfuturehealth.org.uk/) focusing on the link between immune and metabolic exposures and mental health. Access to data for this study is funded until October 2028, and ACCORD and EMREC approvals have already been granted.
+
+- [ ] Create an OFH [account](https://access-research.ourfuturehealth.org.uk/researchers/sign_up)
+- [ ] Submit a researcher application form through your account
+- [ ] Once you are approved as a researcher, ask Arish to add you to our study application
+- [ ] When access is granted, set up your account for the DNAnexus [Trusted Research Environment (TRE)](https://ourfuturehealth.dnanexus.com/panx/projects)
+- [ ] Within the TRE, create a new project (or join an existing one) and dispense data into it using our study ID: **OFHS260060**
+- [ ] Create a virtual cohort using inclusion/exclusion criteria, add relevant data fields, and export the cohort as a dataset
+- [ ] Begin analysis in the DNAnexus R environment
 
 
 ### All of Us (USA)
+All University of Edinburgh researchers have free access to both Registered and Controlled tier data for [All of Us](https://researchallofus.org/). ACCORD and EMREC approval should be secured as per processes outlined above, but approval from a US REC is not needed.
+
+- [ ] [Register](https://www.researchallofus.org/register/) for an All of Us Google account
+- [ ] Verify your identity through ID.me
+- [ ] Complete AoU's required training
+- [ ] Sign the Data User Code of Conduct
+- [ ] Create an appriopriately-named 'workspace' within the [AoU Workbench](https://workbench.verily.com/login)
+- [ ] Provide details of the project within the Research Use Statement Questions: summary, description, purpose, diseases of interest, scientific questions, approaches, and anticipated findings
+- [ ] Dispense Controlled Tier data into the workspace
+- [ ] Create a virtual cohort using inclusion/exclusion criteria, add relevant data fields, and export the cohort as a dataset
+- [ ] Begin analysis in the Workbench R environment
 
 
 
