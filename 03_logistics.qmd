@@ -34,8 +34,10 @@ Within Usher Building, we have access to a kitchen and social space right outsid
 The nearest University of Edinburgh library is located in [Chancellors Building](https://maps.app.goo.gl/Z9My9xSMjH1mmeYy8), where you can also access University-managed desktop computers.
 
 Research data should be stored and organised appropriately in our Edinburgh DataStore folder, which you can access using the following paths:
-Windows: `\\cmvm.datastore.ed.ac.uk\cmvm\sbms\groups\**TBC**`
-Mac: `smb://cmvm.datastore.ed.ac.uk/cmvm/sbms/groups/**TBC**`
+
+* Windows: `\\cmvm.datastore.ed.ac.uk\cmvm\sbms\groups\**TBC**`
+* Mac: `smb://cmvm.datastore.ed.ac.uk/cmvm/sbms/groups/**TBC**`
+
 Instructions on connecting to DataStore are available for [Windows](https://www.wiki.ed.ac.uk/spaces/ResearchServices/pages/312217914/DataStore+-+Windows+Access) and [Mac](https://www.wiki.ed.ac.uk/spaces/ResearchServices/pages/312217917/DataStore+-+Mac+Access) users.
 
 Research data can be shared confidentially using [DataSync](https://datasync.ed.ac.uk/index.php/apps/files/?dir=/&fileid=1111411969) (which also connects directly with DataStore), and shared publicly at the point of publication using [DataShare](https://datashare.ed.ac.uk/).
