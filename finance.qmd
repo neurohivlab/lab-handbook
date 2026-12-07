@@ -2,7 +2,8 @@
 
 The NeuroHIV Lab currently holds funding from the following sources:
 
-* The Karlsson Játiva Charitable Foundation (KJCF), in the form of Arish's KJCF Quest Fellowship; and
+* The Karlsson Játiva Charitable Foundation (KJCF), in the form of Arish's KJCF Quest Fellowship;
+* UK MRC / Our Future Health data access scheme;
 * Matched funding from the Centre for Clinical Brain Sciences at UoE.
 
 ## Spending money
