@@ -29,7 +29,7 @@
 - [ ] Set up recurring supervision meetings with Arish
 - [ ] Get access to any recurring meetings relevant to your project
 - [ ] Get access to People & Money Procurement portal
-- [ ] Get access to our shared [Edinburgh DataStore](https://digitalresearchservices.ed.ac.uk/resources/datastore) folder
+- [ ] Get access to our shared Edinburgh DataStore folder by completing [this form](https://www.ed.ac.uk/is/request-datastore-access)
 
 
 ::: callout-note
@@ -60,4 +60,4 @@ This checklist will be most relevant to those who are registered at other instit
 - [ ] Review this Handbook
 - [ ] Set up recurring supervision meetings with Arish
 - [ ] Get access to any recurring meetings relevant to your project
-- [ ] Set up an [Edinburgh DataStore](https://digitalresearchservices.ed.ac.uk/resources/datastore) visiting user account and get access to our shared DataStore folder
+- [ ] Set up an [Edinburgh DataStore](https://digitalresearchservices.ed.ac.uk/resources/datastore) visiting user account and get access to our shared DataStore folder by completing [this form](https://www.ed.ac.uk/is/request-datastore-access)
