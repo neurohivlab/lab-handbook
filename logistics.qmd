@@ -44,6 +44,9 @@ Research data can be shared confidentially using [DataSync](https://datasync.ed.
 
 Documents (not including research data) should be stored and organised appropriately in our [SharePoint site](https://uoe.sharepoint.com/sites/NeuroHIVLab/) within your own folder.
 
+#### Travel
+Travel should be booked via the University's contracted travel agency, [Key Travel](https://my.keytravel.com/uk/my-travel/booking-online), whenever possible. This allows for direct invoicing, helps keep track of travel expenditure, and provides additional support and benefits for travel such as flexible tickets and negotiated rates. Register as a booker for Key Travel by submitting [this registration form](https://uoe.sharepoint.com/sites/BusinessTravel/SitePages/SubmitNewKTR.aspx).
+
 #### Printing and mailing
 
 Printing instructions are available [here](https://information-services.ed.ac.uk/computing/desktop-personal/edprint). The nearest printer for our offices is in **to be updated**.

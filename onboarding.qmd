@@ -63,3 +63,4 @@ This checklist will be most relevant to those who are registered at other instit
 - [ ] Set up recurring supervision meetings with Arish
 - [ ] Get access to any recurring meetings relevant to your project
 - [ ] Set up an [Edinburgh DataStore](https://digitalresearchservices.ed.ac.uk/resources/datastore) visiting user account and get access to our shared DataStore folder by completing [this form](https://www.ed.ac.uk/is/request-datastore-access)
+- [ ] Get registered as a booker on the University's travel agency, Key Travel, by completing [this registration form](https://uoe.sharepoint.com/sites/BusinessTravel/SitePages/SubmitNewKTR.aspx)
