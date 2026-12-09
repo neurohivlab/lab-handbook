@@ -9,7 +9,7 @@ We abide by the University of Edinburgh's [Annual Leave policy](https://uoe.shar
 
 For full-time employees, this equates to *252 working hours / 36 days* per calendar year. Absences must be requested in People & Money and approved by your line manager (usually Arish).
 
-In our lab, PhD students are entitled to the same leave allowance of *36 days* per calendar year. However, there are currently no formal systems for recording leave for PhD students at Edinburgh, so this must be done informally. You must keep track of your own leave, and will be responsible for ensuring that you do not take too little or too much leave within any year.
+In our lab, PhD students are entitled to the same leave allowance of *36 days* per calendar year. However, there are currently no formal systems for recording leave for PhD students at Edinburgh, so this must be done informally. You must keep track of your own leave, and will be responsible for ensuring that you do not take too little or too much leave within any year. You must also inform your primary supervisor of your annual leave in advance.
 
 You do not need to use your annual leave allowance if you are away at a conference or other event that is directly related to your research project.
 
@@ -44,6 +44,19 @@ You may still choose to use generative AI for a limited set of tasks to support 
 * only use the University of Edinburgh's [locally-hosted AI models in ELM](https://elm.edina.ac.uk/elm), which are environmentally-friendly, free to use, and privacy-focused.
 
 
+## Activities outside your project
+
+You may want to get involved with activities outside your research project which support your overall career development. This can fall broadly into two categories:
+
+1.  Academic citizenship, including serving on University or external committees, reviewing papers for journals, or teaching at the University. These activities are **unremunerated** and you are volunteering your time for them, because academia relies on all members of the community providing a bit of unpaid labour to keep the system running (or, indeed, to try to improve the system for others). You do not need to seek Arish's approval for these activities, as long as they take up no more than 10% (i.e. half a day per week) of your time and do not impede you from accomplishing your project goals.
+
+2.  Work experience, including internships, part-time roles, or consultancy. These activities are **remunerated** (except in the case of unpaid internships) and typically require a substantial time commitment. You need to seek Arish's approval before applying for any such activities, so that you can mutually agree that the activity aligns with your overall career plans and will not impede you from accomplishing your project goals.
+
+In all cases, Arish will support any activities you seek to undertake outside your project with the assumption that **your primary project is always your first priority**.
+
+Nothing described here applies to activities that you undertake outside your normal working hours. That is: if you're doing it outside your working hours, you don't have to seek approval from Arish (again, as long as it doesn't impact your research project). Having hobbies or interests outside academia that you can turn to at the end of each workday is, in fact, the secret to thriving in a mentally-demanding industry!
+
+
 ## Scientific integrity
 
 Research integrity is of great importance to maintain trust in science, appropriately use public or charitable funds, and ensure that research findings translate to meaningful societal impact.
@@ -62,7 +75,7 @@ We follow the IJCME recommendations on [Defining the Role of Authors and Contrib
 3.  Final approval of the version to be published;
 4.  Agreement to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved.
 
-All those who have been substantially involved in collecting or analysing data for a project - regardless of their role or seniority - should be offered co-authorship. Conversely, individuals who have not made a substantial intellectual contribution to a project should not be added to a paper merely because they are in the same lab, department, institution, or research consortium.
+All those who have been substantially involved in collecting or analysing data for a project or made a key intellectual contribution to a paper - regardless of their role or seniority - should be offered co-authorship. This includes students, research assistants, lived experience experts, and other research staff. Conversely, individuals who have not made a substantial intellectual contribution to a project should not be added to a paper merely because they are in the same lab, department, institution, or research consortium.
 
 In the biomedical sciences, first authorship typically lies with the lead analyst on the study, and last authorship lies with the senior researcher responsible for the overall project. The first author is responsible for intellectual leadership of a paper and writing the majority of the text; the first author will be agreed upon by consensus before a draft paper is started. In cases where two trainees are providing approximately equal contributions to analysis and writing, both should be listed as co-first authors. For papers coming out of the NeuroHIV Lab, Arish will serve as the senior researcher, except in cases where another senior researcher has provided more direct supervision or technical support (e.g. in PhD supervisory teams). Allocation of first and last authorship is agreed upon separately for each paper, not as a blanket rule within a project.
 
