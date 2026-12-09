@@ -35,8 +35,8 @@ The nearest University of Edinburgh library is located in [Chancellors Building]
 
 Research data should be stored and organised appropriately in our Edinburgh DataStore folder, which you can access using the following paths:
 
-* Windows: `\\cmvm.datastore.ed.ac.uk\cmvm\sbms\groups\**TBC**`
-* Mac: `smb://cmvm.datastore.ed.ac.uk/cmvm/sbms/groups/**TBC**`
+* Windows: `\\cmvm.datastore.ed.ac.uk\cmvm\sbms\groups\neurohivlab`
+* Mac: `smb://cmvm.datastore.ed.ac.uk/cmvm/sbms/groups/neurohivlab`
 
 Instructions on connecting to DataStore are available for [Windows](https://www.wiki.ed.ac.uk/spaces/ResearchServices/pages/312217914/DataStore+-+Windows+Access) and [Mac](https://www.wiki.ed.ac.uk/spaces/ResearchServices/pages/312217917/DataStore+-+Mac+Access) users.
 
