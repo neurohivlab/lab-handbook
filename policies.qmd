@@ -34,7 +34,7 @@ Generative AI or large-language models (LLMs) such as ChatGPT, Claude, or Gemini
 
 * **Environmental damage**: Most AI models run on extremely resource-intensive data centres. AI companies are building these at an alarming rate, depriving local communities of fresh water and electricity, and intensifying the climate crisis.
 
-For these and many other reasons, in the NeuroHIV Lab **we do not allow use of generative AI or LLMs for writing or research data analysis**.
+Writing about research is a crucial and iterative process; we learn just as much by writing and re-writing as we do through data collection or analysis. We want to make sure that every member of the lab has an opportunity to develop their unique voice and can talk about their work coherently. Use of generative AI for writing is antithetical to these goals. For these and many other reasons, in the NeuroHIV Lab **we do not allow use of generative AI for writing**.
 
 We also strongly discourage the use of generative AI for other tasks, because using these models can lead to cognitive offloading (impeding your own learning and growth) and reproduce existing biases or inaccuracies in data. More information about these challenges can be found in the University of Edinburgh's [AI policy](https://information-services.ed.ac.uk/computing/comms-and-collab/elm/responsible-ai-and-safety).
 
